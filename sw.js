@@ -4,8 +4,8 @@
    L'elenco dei file qui sotto lo scrive crea_pwa_zip.py a ogni versione. */
 importScripts('versione.js'); // definisce self.VERSIONE
 
-const CACHE = 'magiskmanager-' + self.VERSIONE;
-const FILE = [
+const CACHE =( 'magiskmanager-' + self.VERSIONE)+'-brand-20261128';
+const FILE = ['./lollo-logo.png',
   "./",
   ".github/workflows/apk.yml",
   "buildozer.spec",
